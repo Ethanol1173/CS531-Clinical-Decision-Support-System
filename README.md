@@ -56,8 +56,3 @@ The recorded Windows environment used Python 3.14.6, PyTorch 2.11.0+cu128 and an
 - **Steps 14–20** cover external inference, label orientation, AGLC and post-processing. Restore the corresponding checkpoints and external scan manifest before inference.
 - **Steps 21–24** document exploratory screening, retrieval and anatomical experiments. The final classification results come from STEP 25.
 - **Steps 25–26** cover synthetic generation, classification and verification. Match `ROOT`, `SOURCE`, `INF`, `PP` and `SRC` to the relevant run directories and retain the source integrity checks.
-
-### Upstream code
-
-- [NIC-VICOROB · TopCoW 2024 segmentation baseline](https://github.com/NIC-VICOROB/CoW-multiclass-segmentation-TopCoW24/tree/e47cc66e9211d3dab8400ffac599c3523d0f08d9)
-- [Pengcheng Shi et al. · cbDice loss implementation](https://github.com/PengchengShi1220/cbDice/tree/a970c1d4e2fed9725b14a7556cc45979892dcce7/loss)
